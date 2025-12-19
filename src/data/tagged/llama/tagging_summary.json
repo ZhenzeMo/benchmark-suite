@@ -1,0 +1,89 @@
+{
+  "timestamp": "2025-12-18T21:31:48.241095",
+  "model": "meta-llama/llama-3.3-70b-instruct",
+  "temperature": 0.3,
+  "input_dir": "src/data/rawdata/highpriorityUsers",
+  "output_dir": "src/data/tagged/llama",
+  "total_users": 13,
+  "total_topics_tagged": 20,
+  "user_details": {
+    "AVeryBrownGirlNerd": {
+      "username": "AVeryBrownGirlNerd",
+      "topics_tagged": 1,
+      "topics_selected": 1,
+      "file": "AVeryBrownGirlNerd.json"
+    },
+    "Firm-Molasses-4913": {
+      "username": "Firm-Molasses-4913",
+      "topics_tagged": 2,
+      "topics_selected": 2,
+      "file": "Firm-Molasses-4913.json"
+    },
+    "Gandoff2169": {
+      "username": "Gandoff2169",
+      "topics_tagged": 1,
+      "topics_selected": 1,
+      "file": "Gandoff2169.json"
+    },
+    "Individual_Ad_9213": {
+      "username": "Individual_Ad_9213",
+      "topics_tagged": 1,
+      "topics_selected": 1,
+      "file": "Individual_Ad_9213.json"
+    },
+    "Longjumping_Win4291": {
+      "username": "Longjumping_Win4291",
+      "topics_tagged": 1,
+      "topics_selected": 1,
+      "file": "Longjumping_Win4291.json"
+    },
+    "ProfessorYaffle1": {
+      "username": "ProfessorYaffle1",
+      "topics_tagged": 3,
+      "topics_selected": 3,
+      "file": "ProfessorYaffle1.json"
+    },
+    "R4eth": {
+      "username": "R4eth",
+      "topics_tagged": 1,
+      "topics_selected": 1,
+      "file": "R4eth.json"
+    },
+    "Trevena_Ice": {
+      "username": "Trevena_Ice",
+      "topics_tagged": 2,
+      "topics_selected": 2,
+      "file": "Trevena_Ice.json"
+    },
+    "issy_haatin": {
+      "username": "issy_haatin",
+      "topics_tagged": 3,
+      "topics_selected": 3,
+      "file": "issy_haatin.json"
+    },
+    "jackb6ii": {
+      "username": "jackb6ii",
+      "topics_tagged": 1,
+      "topics_selected": 1,
+      "file": "jackb6ii.json"
+    },
+    "moew4974": {
+      "username": "moew4974",
+      "topics_tagged": 1,
+      "topics_selected": 1,
+      "file": "moew4974.json"
+    },
+    "orangeupurple1": {
+      "username": "orangeupurple1",
+      "topics_tagged": 1,
+      "topics_selected": 1,
+      "file": "orangeupurple1.json"
+    },
+    "swillshop": {
+      "username": "swillshop",
+      "topics_tagged": 2,
+      "topics_selected": 2,
+      "file": "swillshop.json"
+    }
+  }
+}

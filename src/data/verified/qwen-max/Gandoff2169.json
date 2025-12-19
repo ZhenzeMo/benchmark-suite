@@ -1,0 +1,38 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1kjdc5j",
+      "comment_id": "mrmhhsj",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e10",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The scenario does not explicitly state that the sister loved their grandmother as much, only that she is using the name Lena."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e7",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not emphasize the age and timing of having a child as a significant point."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e10",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not support this evidence as it is more of an opinion rather than a factual claim from the scenario."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e3",
+        "e4",
+        "e8",
+        "e9"
+      ],
+      "ranking_changed": true,
+      "original_top": "e1",
+      "new_top": "e3"
+    }
+  ]
+}

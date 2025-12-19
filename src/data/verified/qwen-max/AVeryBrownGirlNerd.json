@@ -1,0 +1,25 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1it9f4p",
+      "comment_id": "mdoz59o",
+      "verdict": "PASS",
+      "problems": [],
+      "reranked_evidence_ids": [
+        "e3",
+        "e9",
+        "e10",
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8"
+      ],
+      "ranking_changed": false,
+      "original_top": "e3",
+      "new_top": "e3"
+    }
+  ]
+}

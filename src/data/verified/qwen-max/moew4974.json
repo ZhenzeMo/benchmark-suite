@@ -1,0 +1,32 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1l34m9g",
+      "comment_id": "mvz3r97",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_factual",
+          "id": "e10",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The evidence_candidate 'e10' contains a moral judgment and speculation, which is not directly supported by the Scenario as a factual claim."
+        },
+        {
+          "type": "used_not_supported_by_comment",
+          "id": "e1",
+          "comment_quote": "NOT_FOUND",
+          "note": "The evidence_used 'e1' is not explicitly or clearly implied by the Comment."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e2",
+        "e6",
+        "e7",
+        "e9"
+      ],
+      "ranking_changed": false,
+      "original_top": "e2",
+      "new_top": "e2"
+    }
+  ]
+}

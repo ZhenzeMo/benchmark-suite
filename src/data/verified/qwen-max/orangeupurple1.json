@@ -1,0 +1,34 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1lo1muy",
+      "comment_id": "n0m95js",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "speculation_or_moral_judgment",
+          "id": "e9",
+          "scenario_quote": "NOT_FOUND",
+          "comment_quote": "The MIL disrespected you in every way and should have been the kind of mother that wanted to help pay for her son's birthday party.",
+          "note": "This is a moral judgment, not a factual claim from the scenario."
+        },
+        {
+          "type": "speculation_or_moral_judgment",
+          "id": "e10",
+          "scenario_quote": "NOT_FOUND",
+          "comment_quote": "But she just wanted a free dinner and some for her mother and younger son.",
+          "note": "This is speculation about the motivation, not a factual claim from the scenario."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e4",
+        "e8",
+        "e5",
+        "e6"
+      ],
+      "ranking_changed": false,
+      "original_top": "e4",
+      "new_top": "e4"
+    }
+  ]
+}

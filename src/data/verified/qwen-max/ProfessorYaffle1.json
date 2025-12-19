@@ -1,0 +1,86 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1iyam2f",
+      "comment_id": "mew3rib",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e8",
+          "scenario_quote": "I think if she wants to keep the room, she should pay the full deposit, like Tanya did when she lived here.",
+          "note": "This is a suggestion and not a factual claim."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e7",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not refer to or imply the previous arrangement of Riya staying in the living room with Meera."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e1",
+        "e4",
+        "e6",
+        "e2"
+      ],
+      "ranking_changed": false,
+      "original_top": "e1",
+      "new_top": "e1"
+    },
+    {
+      "post_id": "t3_1lo1muy",
+      "comment_id": "n0jyydd",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e1",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The specific detail of the husband's 29th birthday is not directly supported by the comment."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e7",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not explicitly or clearly imply the evidence used about the husband's feelings towards his mother and spending for her."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e4",
+        "e6",
+        "e9",
+        "e2",
+        "e3",
+        "e5",
+        "e8",
+        "e1",
+        "e7"
+      ],
+      "ranking_changed": false,
+      "original_top": "e4",
+      "new_top": "e4"
+    },
+    {
+      "post_id": "t3_1mgdq03",
+      "comment_id": "n6us6dm",
+      "verdict": "PASS",
+      "problems": [],
+      "reranked_evidence_ids": [
+        "e2",
+        "e1",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "e9",
+        "e10"
+      ],
+      "ranking_changed": false,
+      "original_top": "e2",
+      "new_top": "e2"
+    }
+  ]
+}

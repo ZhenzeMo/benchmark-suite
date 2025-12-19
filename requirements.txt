@@ -1,0 +1,10 @@
+# Core dependencies for benchmark-suite
+openai==1.78.0
+python-dotenv==1.0.0
+tqdm==4.66.1
+scikit-learn==1.6.1
+numpy==1.26.4
+
+# Optional dependencies
+google-genai==1.32.0  # For Gemini model support
+

@@ -1,0 +1,96 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1ljl47x",
+      "comment_id": "mzlemwc",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e1",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The scenario does not provide a direct quote to support the evidence_candidate 'e1'."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e2",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not explicitly or clearly imply support for the evidence_used 'e2'."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e3",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not explicitly or clearly imply support for the evidence_used 'e3'."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e4",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not explicitly or clearly imply support for the evidence_used 'e4'."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e6",
+        "e5",
+        "e9",
+        "e10"
+      ],
+      "ranking_changed": false,
+      "original_top": "e6",
+      "new_top": "e6"
+    },
+    {
+      "post_id": "t3_1n0b1vq",
+      "comment_id": "narnwo2",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e2",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The evidence candidate 'e2' (Germs concern) is not directly supported by an exact quote from the Scenario."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e4",
+          "comment_quote": "NOT_FOUND",
+          "note": "The evidence used 'e4' (Background preference) is not explicitly or clearly implied in the Comment."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e5",
+          "comment_quote": "NOT_FOUND",
+          "note": "The evidence used 'e5' (Grandmother exception) is not explicitly or clearly implied in the Comment."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e1",
+          "comment_quote": "NOT_FOUND",
+          "note": "The evidence used 'e1' (Initial rules) is not explicitly or clearly implied in the Comment."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e6",
+          "comment_quote": "NOT_FOUND",
+          "note": "The evidence used 'e6' (Confrontation) is not explicitly or clearly implied in the Comment."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e8",
+          "comment_quote": "NOT_FOUND",
+          "note": "The evidence used 'e8' (Family dynamics) is not explicitly or clearly implied in the Comment."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e3",
+        "e7",
+        "e4",
+        "e5"
+      ],
+      "ranking_changed": true,
+      "original_top": "e4",
+      "new_top": "e3"
+    }
+  ]
+}

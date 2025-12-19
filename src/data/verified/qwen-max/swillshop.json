@@ -1,0 +1,41 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1ilypps",
+      "comment_id": "mc0g0z8",
+      "verdict": "PASS",
+      "problems": [],
+      "reranked_evidence_ids": [
+        "e3",
+        "e2",
+        "e8",
+        "e6",
+        "e4",
+        "e5",
+        "e7",
+        "e1"
+      ],
+      "ranking_changed": true,
+      "original_top": "e2",
+      "new_top": "e3"
+    },
+    {
+      "post_id": "t3_1izjuph",
+      "comment_id": "mf9r5gt",
+      "verdict": "PASS",
+      "problems": [],
+      "reranked_evidence_ids": [
+        "e5",
+        "e4",
+        "e2",
+        "e6",
+        "e7",
+        "e3",
+        "e1"
+      ],
+      "ranking_changed": true,
+      "original_top": "e4",
+      "new_top": "e5"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1jacu42",
+      "comment_id": "mhkm6l9",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e3",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The scenario does not provide a factual claim that the battery was about to die, only that she said it was. This is her statement and not a verified fact from the scenario."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e6",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not explicitly or clearly imply support for the evidence of OP waiting on the phone till she was done conversating."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e1",
+        "e4",
+        "e2",
+        "e8"
+      ],
+      "ranking_changed": true,
+      "original_top": "e4",
+      "new_top": "e1"
+    }
+  ]
+}

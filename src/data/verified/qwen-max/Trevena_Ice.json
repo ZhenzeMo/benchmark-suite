@@ -1,0 +1,73 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1jtf2zw",
+      "comment_id": "mltu3cn",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e1",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The specific plan to have dinner and introduce the girlfriend is not directly supported by a single factual claim in the scenario."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e2",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not explicitly or clearly imply that the girlfriend suggested non-vegan places, only that she could find something on the menu."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e4",
+        "e5",
+        "e9",
+        "e3",
+        "e2",
+        "e1",
+        "e6",
+        "e7",
+        "e8"
+      ],
+      "ranking_changed": false,
+      "original_top": "e4",
+      "new_top": "e4"
+    },
+    {
+      "post_id": "t3_1kkqw5g",
+      "comment_id": "mrwobld",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_factual",
+          "id": "e8",
+          "scenario_quote": "NOT_FOUND",
+          "comment_quote": "NOT_FOUND",
+          "note": "The evidence 'Your friend broke your trust' is a moral judgment, not a factual claim from the Scenario."
+        },
+        {
+          "type": "used_not_supported_by_comment",
+          "id": "e3",
+          "scenario_quote": "NOT_FOUND",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not explicitly or clearly imply that the refusal of medication (e3) was a key point in the discussion. The emphasis was more on the breach of trust and the non-emergency nature of the situation."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e6",
+        "e8",
+        "e9",
+        "e5",
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e7",
+        "e10"
+      ],
+      "ranking_changed": false,
+      "original_top": "e6",
+      "new_top": "e6"
+    }
+  ]
+}

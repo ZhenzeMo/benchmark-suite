@@ -1,0 +1,32 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1jq03wh",
+      "comment_id": "ml4z5iv",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e2",
+          "scenario_quote": "Our old front yard was a grass yard. We regularly had issues with people letting their pets shit and piss.",
+          "note": "The comment does not refer to the past issues with the old grass yard."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e2",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not mention or imply the past issues with the old grass yard, which is referenced in e2."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e3",
+        "e4",
+        "e6",
+        "e7"
+      ],
+      "ranking_changed": true,
+      "original_top": "e6",
+      "new_top": "e3"
+    }
+  ]
+}

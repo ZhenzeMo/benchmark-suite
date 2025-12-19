@@ -1,0 +1,100 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1i08dss",
+      "comment_id": "m6y8rvq",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e5",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The scenario does not provide a factual claim that the smell is unbearable, only the opinion of the narrator."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e5",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not support the unbearable smell as an issue, rather it questions its significance."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e3",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not reference or imply the financial background argument."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e4",
+        "e10",
+        "e9",
+        "e3"
+      ],
+      "ranking_changed": true,
+      "original_top": "e3",
+      "new_top": "e4"
+    },
+    {
+      "post_id": "t3_1i3zuao",
+      "comment_id": "m7s27nd",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e2",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The scenario does not provide a direct quote to support the existence of contracts for the safety of the birds."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e7",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not explicitly or clearly imply support for the breeder's explanation as given in e7."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e5",
+        "e6",
+        "e3",
+        "e9",
+        "e4",
+        "e1",
+        "e8",
+        "e2",
+        "e10",
+        "e7"
+      ],
+      "ranking_changed": false,
+      "original_top": "e5",
+      "new_top": "e5"
+    },
+    {
+      "post_id": "t3_1jwvm56",
+      "comment_id": "mmnrjcy",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e2",
+          "scenario_quote": "I let a car with its blinker on merge in front of me, and then kept close to continue.",
+          "note": "The scenario does not explicitly state that the person had to be let in at any point, which is implied by the comment."
+        },
+        {
+          "type": "used_not_supported",
+          "id": "e1",
+          "comment_quote": "NOT_FOUND",
+          "note": "The comment does not directly support or mention the existence of a merge lane as described in the scenario."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e3",
+        "e4",
+        "e5",
+        "e1"
+      ],
+      "ranking_changed": false,
+      "original_top": "e3",
+      "new_top": "e3"
+    }
+  ]
+}

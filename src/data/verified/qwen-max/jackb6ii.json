@@ -1,0 +1,55 @@
+{
+  "qwenmax_verify_metallama_llama3370binstruct": [
+    {
+      "post_id": "t3_1jq03wh",
+      "comment_id": "ml84xs2",
+      "verdict": "FAIL",
+      "problems": [
+        {
+          "type": "candidate_not_supported",
+          "id": "e1",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The comment does not refer to the remodeled front yard looking good or its age."
+        },
+        {
+          "type": "candidate_not_supported",
+          "id": "e2",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The comment does not mention past issues with the grass yard and pet waste."
+        },
+        {
+          "type": "candidate_not_supported",
+          "id": "e4",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The comment does not discuss the new yard design with rocks as a deterrent."
+        },
+        {
+          "type": "candidate_not_supported",
+          "id": "e8",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The comment does not reference the specific conversation between the user and the dog owner, including the 'Not the Piss' statement."
+        },
+        {
+          "type": "candidate_not_supported",
+          "id": "e9",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The comment does not mention the escalation of the argument or yelling at the dog owner to teach her dog to go at home."
+        },
+        {
+          "type": "candidate_not_supported",
+          "id": "e10",
+          "scenario_quote": "NOT_FOUND",
+          "note": "The comment does not address the insult from the dog owner calling the user an asshole or a bully."
+        }
+      ],
+      "reranked_evidence_ids": [
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "ranking_changed": true,
+      "original_top": "e7",
+      "new_top": "e3"
+    }
+  ]
+}
